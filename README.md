@@ -1,11 +1,17 @@
 # concepts-for-mobile-system-desygn-interview
 
 Http methods:
+
 GET	Read/Retrieve a resource or a list of resources.
+
 POST	Create a new resource on the server.	
+
 PUT	Update/Replace a resource entirely.
+
 DELETE	Delete a specified resource.	
+
 PATCH	Modify a resource by applying a partial update.
+
 
 http codes:
 2xx - success
